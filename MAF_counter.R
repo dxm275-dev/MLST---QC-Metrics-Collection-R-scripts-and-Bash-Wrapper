@@ -9,7 +9,7 @@ library(optparse)
 library(logr)
 
 #basedir
-basedir0 <- "/scicomp/home-pure/rtf4/CD_MLST_outdir/MiSeq-M03242" 
+basedir0 <- "/path/to/wkd" 
 
 #look in each subdirectory w/ substring test_MiSeq_results_ for a directory called results_summary
 #Then look for a file tagged sum_res and ending in .tsv
